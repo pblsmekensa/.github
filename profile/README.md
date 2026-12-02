@@ -22,7 +22,7 @@ Setiap tiket memiliki QR code unik yang dipindai oleh panitia di pintu masuk. Ha
 ## Arsitektur Singkat
 
 ```
-Aplikasi Scanner ──▶ Backend (NestJS) ──▶ PostgreSQL / Redis
+Aplikasi Scanner ──▶ Backend (NestJS) ──▶ PostgreSQL
                           │
                           └──▶ WebSocket ──▶ Dashboard Web
 ```
