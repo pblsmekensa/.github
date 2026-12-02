@@ -1,39 +1,23 @@
-<div align="center">
-
-<a href="http://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg" width="120" align="middle" alt="Logo Stm" /></a>
+<p align="center">
+  <a href="https://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg" width="120" align="middle" alt="Logo Stm" /></a>
+</p>
 
 # PBL Smekensa
+Sistem ticketing dan pemindaian tiket untuk acara PBL SMKN 1 Blitar. Organisasi ini berisi seluruh kode sumber yang menyusun sistem tersebut, dan terbuka untuk kontribusi.
 
-**Sistem ticketing & scan tiket untuk acara PBL SMKN 1 Blitar**
-
-[Website](https://pblsmekensa.pages.dev) · [Laporkan Masalah](https://github.com/pblsmekensa/.github/issues)
-
-</div>
-
----
+[Website](https://pblsmekensa.pages.dev)
 
 ## Tentang
-
-PBL Smekensa adalah sistem ticketing untuk acara PBL SMKN 1 Blitar. Setiap
-tiket memiliki QR code unik yang dipindai panitia di pintu masuk, dengan
-dashboard realtime untuk memantau jumlah pengunjung yang sudah masuk.
-
-## Fitur Utama
-
-- 🎫 Tiket dengan ID unik dan QR code
-- 📷 Scanner cepat lewat aplikasi mobile (Android & iOS)
-- ⚡ Dashboard realtime (WebSocket) untuk statistik scan
-- 🔒 Sistem izin perangkat: scanner hanya bisa dipakai perangkat yang disetujui admin
-- 🚫 Anti double-scan, tiket yang sudah dipindai langsung ditandai
+Setiap tiket memiliki QR code unik yang dipindai oleh panitia di pintu masuk. Hasil pemindaian disimpan di server dan ditampilkan secara realtime pada dashboard web untuk memantau jumlah pengunjung yang sudah masuk.
 
 ## Repositori
 
 | Repo | Deskripsi | Teknologi |
 |------|-----------|-----------|
-| [`PBLFrontend`](https://github.com/pblsmekensa/PBLFrontend) | Website & dashboard | SvelteKit, Cloudflare Pages |
-| [`PBLBackend`](https://github.com/pblsmekensa/PBLBackend) | REST API & WebSocket | NestJS, PostgreSQL, Redis, Drizzle |
-| [`PBLScanner`](https://github.com/pblsmekensa/PBLScanner) | Aplikasi scanner | React Native,  Expo |
-| [`TICM`](https://github.com/pblsmekensa/TicketCreatorMachine) | Mesin Pembuat Tiket | SvelteKit, Cloudflare Pages |
+| [`PBLFrontend`](https://github.com/pblsmekensa/PBLFrontend) | Website dan dashboard | SvelteKit, Cloudflare Pages |
+| [`PBLBackend`](https://github.com/pblsmekensa/PBLBackend) | REST API dan WebSocket | NestJS, PostgreSQL, Redis, Drizzle |
+| [`PBLScanner`](https://github.com/pblsmekensa/PBLScanner) | Aplikasi scanner Android | React Native, Expo |
+| [`TicketCreatorMachine`](https://github.com/pblsmekensa/TicketCreatorMachine) | Mesin pembuat tiket | SvelteKit, Cloudflare Pages |
 
 ## Arsitektur Singkat
 
@@ -44,6 +28,14 @@ Aplikasi Scanner ──▶ Backend (NestJS) ──▶ PostgreSQL / Redis
 ```
 
 ## Kontribusi
+Kontribusi dalam bentuk perbaikan bug, peningkatan fitur, maupun dokumentasi sangat diterima. Silakan pilih repositori yang ingin Anda kerjakan, lalu ikuti petunjuk persiapan lingkungan, cara menjalankan di lokal, dan alur Pull Request yang tertulis pada README di repositori tersebut.
 
-Ingin membantu atau punya saran? Buka [Issue](https://github.com/pblsmekensa/.github/issues)
-atau kirim Pull Request.
+Jika Anda menemukan bug atau memiliki saran, silakan buka Issue pada repositori yang bersangkutan.
+
+## Kontak
+Untuk pertanyaan atau akses tambahan, silakan hubungi melalui Telegram.
+
+<a href="https://telegram.me/kcpix" target="_blank"><img src="https://storage.letterto.site/assets/telegram-svgrepo-com.svg" width="50" align="middle" alt="Telegram Logo" /></a>
+
+## Thanks
+Terima kasih telah ikut membantu berkontribusi dalam proyek ini, mari kita menjaga proyek tetap hidup dan mudah diakses oleh semua orang.
