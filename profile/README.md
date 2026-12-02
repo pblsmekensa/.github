@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg?v=2" width="120" align="middle" alt="Logo Stm" /></a>
+  <a href="https://pblsmekensa.pages.dev/" target="_blank"><img src="https://storage.letterto.site/assets/logostm.svg" width="120" align="middle" alt="Logo Stm" /></a>
 </p>
 
 # PBL Smekensa
