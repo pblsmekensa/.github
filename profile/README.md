@@ -15,7 +15,7 @@ Setiap tiket memiliki QR code unik yang dipindai oleh panitia di pintu masuk. Ha
 | Repo | Deskripsi | Teknologi |
 |------|-----------|-----------|
 | [PBLFrontend](https://github.com/pblsmekensa/PBLFrontend) | Website dan dashboard | SvelteKit, Cloudflare Pages |
-| [PBLBackend](https://github.com/pblsmekensa/PBLBackend) | REST API dan WebSocket | NestJS, PostgreSQL, Redis, Drizzle |
+| [PBLBackend](https://github.com/pblsmekensa/PBLBackend) | REST API dan WebSocket | NestJS, PostgreSQL, Drizzle |
 | [PBLScanner](https://github.com/pblsmekensa/PBLScanner) | Aplikasi scanner Android | React Native, Expo |
 | [TicketCreatorMachine](https://github.com/pblsmekensa/TicketCreatorMachine) | Mesin pembuat tiket | SvelteKit, Cloudflare Pages |
 
