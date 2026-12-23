@@ -18,7 +18,7 @@ Setiap tiket memiliki QR code unik yang dipindai oleh panitia di pintu masuk. Ha
 | [PBLBackend](https://github.com/pblsmekensa/PBLBackend) | REST API dan WebSocket | NestJS, PostgreSQL, Drizzle |
 | [PBLScanner](https://github.com/pblsmekensa/PBLScanner) | Aplikasi scanner Android | React Native, Expo |
 | [TicketCreatorMachine](https://github.com/pblsmekensa/TicketCreatorMachine) | Mesin pembuat tiket | SvelteKit, Cloudflare Pages |
-| [PBLScannerIOS](https://github.com/pblsmekensa/PBLScannerIOS) | PWA scanner IOS | NuxtJS, Cloudflare Pages |
+| [PBLScannerIOS](https://github.com/pblsmekensa/PBLScannerIOS) | PWA scanner iOS | NuxtJS, Cloudflare Pages |
 
 ## Arsitektur Singkat
 
